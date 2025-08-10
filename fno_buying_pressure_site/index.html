@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FnO Buying Pressure — Live</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><h1>FnO Buying Pressure — Live</h1><p id="subtitle">Auto-checking liquid optionable stocks (every 10s)</p></header>
+  <main>
+    <div id="controls">
+      <label>Poll interval (sec): <input id="interval" type="number" value="10" min="5" max="60" /></label>
+      <label>Alert threshold (score): <input id="threshold" type="number" value="70" min="1" max="1000" /></label>
+      <button id="startBtn">Start</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+    <section id="list"></section>
+  </main>
+  <footer>Note: This client-only site uses a public CORS proxy (allorigins); if some data fails to load, try again or host backend to avoid rate limits.</footer>
+<script src="app.js"></script>
+</body>
+</html>

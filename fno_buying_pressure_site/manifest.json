@@ -1,0 +1,9 @@
+{
+  "short_name": "FnOPressure",
+  "name": "FnO Buying Pressure Live",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071627",
+  "theme_color": "#053050",
+  "icons": []
+}
